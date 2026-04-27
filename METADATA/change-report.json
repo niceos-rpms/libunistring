@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libunistring",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.3-1",
+        "old": "1.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libunistring",
+        "old": "libunistring"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.3",
+        "old": "1.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libunistring-1.3.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "58d892578d4d7b58534830b2518a23d4e30b9820a8a42d427f1e08f684d92ddb",
+      "exists_in_core": true,
+      "new_sha256": "58d892578d4d7b58534830b2518a23d4e30b9820a8a42d427f1e08f684d92ddb",
+      "old_lock_sha256": "58d892578d4d7b58534830b2518a23d4e30b9820a8a42d427f1e08f684d92ddb"
+    },
+    "spec_file": "libunistring.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libunistring",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libunistring-1.3.tar.xz",
+      "gost12": "225d16a42b03aa37e741322dfe4b6bb2870c68d7e1341455186a51e831785dea",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libunistring-1.3.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.xz",
+      "sha256": "f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527",
+      "size": 2753448,
+      "token": "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.xz",
+      "wanted": "libunistring-1.3.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libunistring",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.3-1",
+    "name": "libunistring",
+    "release": "1",
+    "version": "1.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libunistring.spec",
+    "gost12": "153377da17088a779bf3060361be1744930c5da9fba2047194d9b852df75399a",
+    "preprocessed_sha256": "be01ec3d6491ae7860e2167d4401cc4b3f527d8d37d318a230f426a77363a2ea",
+    "sha256": "58d892578d4d7b58534830b2518a23d4e30b9820a8a42d427f1e08f684d92ddb"
+  }
+}

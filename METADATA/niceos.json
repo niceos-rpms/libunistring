@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libunistring:libunistring:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "bundled(gnulib)"
+    ],
+    "Requires": [
+      "libunistring = 1.3-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libunistring@1.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8cd9619fc587a862dd3e68230921bb3bb1322b1395e18eb3dcca12fb8351c4bc",
+  "metadata_format": 2,
+  "package_dir": "libunistring",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libunistring.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libunistring-1.3.tar.xz",
+        "gost12": "225d16a42b03aa37e741322dfe4b6bb2870c68d7e1341455186a51e831785dea",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libunistring-1.3.tar.xz",
+        "remote_url": "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.xz",
+        "sha256": "f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527",
+        "size": 2753448,
+        "token": "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.xz",
+        "wanted": "libunistring-1.3.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.3-1",
+    "gost12": "153377da17088a779bf3060361be1744930c5da9fba2047194d9b852df75399a",
+    "license": "LGPL-3.0-or-later",
+    "name_tag": "libunistring",
+    "preprocessed_sha256": "be01ec3d6491ae7860e2167d4401cc4b3f527d8d37d318a230f426a77363a2ea",
+    "release": "1",
+    "sha256": "58d892578d4d7b58534830b2518a23d4e30b9820a8a42d427f1e08f684d92ddb",
+    "summary": "Library for working with Unicode strings",
+    "url": "https://www.gnu.org/software/libunistring",
+    "version": "1.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}
